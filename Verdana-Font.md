@@ -6,6 +6,10 @@ Verdana cannot be packaged with Glimpse because of its licencing restrictions. H
 
 http://sourceforge.net/projects/corefonts/files/the%20fonts/final/verdan32.exe/download
 
+### Linux (RPM)
+
+http://avi.alkalay.net/software/webcore-fonts/
+
 ### Ubuntu
 
 Follow the instructions at https://wiki.ubuntu.com/Fonts. The package you need to install is either _ttf-mscorefonts-installer_ or _msttcorefonts_.
