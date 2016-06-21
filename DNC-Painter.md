@@ -85,4 +85,4 @@ If you wrote the DNC_FLAT data to the default path, just run `DncPainterExample`
 
 ![](images/DncPainterExample.png)
 
-To use a different DNC_FLAT location, pass in the JVM prop `-Dglimpse.dnc.flatDir="..."` when you run `DncPainterExample`.
+To use a different DNC_FLAT location, run `DncPainterExample` with the the JVM property `-Dglimpse.dnc.flatDir="..."`.
