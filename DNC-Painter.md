@@ -2,7 +2,7 @@ Glimpse's DncPainter shows information from Digital Nautical Charts. DNC data fo
 
 The DNC charts come in a form that isn't well suited to fast rendering. Glimpse addresses this problem in two steps:
 
-1. Convert from the original VPF format to an intermediate DNC_FLAT format, which allows fast loading
+1. Convert from the original VPF format to DNC_FLAT format, which allows fast loading
 2. Project from DNC_FLAT format to DNC_RENDER format, which allows fast rendering
 
 
