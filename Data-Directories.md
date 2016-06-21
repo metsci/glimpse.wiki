@@ -30,7 +30,7 @@ To use different locations, set the following environment vars:
 | User data   | `GLIMPSE_USER_DATA`   |
 | User cache  | `GLIMPSE_USER_CACHE`  |
 
-When choosing data locations, be aware that data files can get large (tens of GBs), depending on what parts of Glimpse you're using (e.g. DNCs). Also, disk performance can have a noticeable effect on the smoothness of some Glimpse functionality.
+When choosing data locations, be aware that data files can get large, depending on what parts of Glimpse you're using (DNC data, for example, can take up tens of GBs). Also, disk performance can have a noticeable effect on the smoothness of some Glimpse functionality.
 
 ### Overriding with JVM Properties
 To override the locations for a specific run of a program, pass the following JVM props:
