@@ -27,6 +27,15 @@ By default, DNC data will be stored in the following locations:
 
 If you want to override the default locations, the recommended method is to set the `GLIMPSE_USER_DATA` and `GLIMPSE_USER_CACHE` environment variables. See [here](Data Directories) for more info.
 
+When choosing data locations, be aware that data files can get large -- DNC data, for example, can take up tens of GBs. Also, disk performance can have a noticeable effect on the responsiveness of DNC functionality.
+
+For unusual cases where the DNC data needs to be kept outside the Glimpse data directories, the locations for DNC data can be overridden with the following environment variables:
+
+|            | Environment Variable |
+|------------|----------------------|
+| DNC_FLAT   | `GLIMPSE_DNC_FLAT`   |
+| DNC_RENDER | `GLIMPSE_DNC_RENDER` |
+
 
 ### Converting from VPF to DNC_FLAT
 
