@@ -25,7 +25,7 @@ By default, DNC data will be stored in the following locations:
 | DNC_FLAT   | `~/.local/share/glimpse/DNC_FLAT` |
 | DNC_RENDER | `~/.cache/glimpse/DNC_RENDER`     |
 
-If you want to override the default locations, the recommended method is to set the `GLIMPSE_USER_DATA` and `GLIMPSE_USER_CACHE` environment variables. See [here](Data Directories) for more info.
+If you want to override the default locations, the recommended method is to set the `GLIMPSE_USER_DATA` and `GLIMPSE_USER_CACHE` environment variables. See [here](Data Directories) for more information.
 
 When choosing data locations, be aware that data files can get large -- DNC data, for example, can take up tens of GBs. Also, disk performance can have a noticeable effect on the responsiveness of DNC functionality.
 
@@ -35,6 +35,15 @@ For unusual cases where the DNC data needs to be kept outside the Glimpse data d
 |------------|----------------------|
 | DNC_FLAT   | `GLIMPSE_DNC_FLAT`   |
 | DNC_RENDER | `GLIMPSE_DNC_RENDER` |
+
+To override the DNC data locations for a specific run of a program, pass the following JVM props:
+
+|            | JVM Property                    |
+|------------|---------------------------------|
+| DNC_FLAT   | `-Dglimpse.dnc.flatDir="..."`   |
+| DNC_RENDER | `-Dglimpse.dnc.renderDir="..."` |
+
+JVM properties take precedence over environment variables.
 
 
 ### Converting from VPF to DNC_FLAT
