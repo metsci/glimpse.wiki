@@ -8,6 +8,25 @@ The DNC charts come in a form that isn't well suited to fast rendering. Glimpse 
 
 ### DNC Data Directories
 
+By default, DNC data will be stored in the following locations:
+
+|            | Windows                                   |
+|------------|-------------------------------------------|
+| DNC_FLAT   | `%LOCALAPPDATA%\Glimpse\Data\DNC_FLAT`    |
+| DNC_RENDER | `%LOCALAPPDATA%\Glimpse\Cache\DNC_RENDER` |
+
+|            | Mac OS                                |
+|------------|---------------------------------------|
+| DNC_FLAT   | `~/Library/Glimpse/Data/DNC_FLAT`     |
+| DNC_RENDER | `~/Library/Caches/Glimpse/DNC_RENDER` |
+
+|            | Other OSes                        |
+|------------|-----------------------------------|
+| DNC_FLAT   | `~/.local/share/glimpse/DNC_FLAT` |
+| DNC_RENDER | `~/.cache/glimpse/DNC_RENDER`     |
+
+If you want to override the default locations, the recommended method is to set the `GLIMPSE_USER_DATA` and `GLIMPSE_USER_CACHE` environment variables. See [here](Data Directories) for more info.
+
 
 ### Converting from VPF to DNC_FLAT
 
