@@ -70,7 +70,7 @@ Select the checkboxes for the DNC databases you wish to convert. There are `Sele
 
 ![](images/DncConverter3.png)
 
-In the `FLAT Parent` field, enter the path of the destination directory. Here, we will use the default location for Linux:
+In the `FLAT Parent` field, enter the path of the destination directory. Typically the default value should be used -- that's where DncPainter will look for the data, by default. Here, we will use the default location for Linux:
 
 ![](images/DncConverter4.png)
 
@@ -80,3 +80,9 @@ Click the `Convert` button, and wait for conversion to complete:
 
 
 ### Running DncPainterExample
+
+If you wrote the DNC_FLAT data to the default path, just run `DncPainterExample`:
+
+![](images/DncPainterExample.png)
+
+To use a different DNC_FLAT location, pass in the JVM prop `-Dglimpse.dnc.flatDir="..."` when you run `DncPainterExample`.
