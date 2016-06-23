@@ -1,5 +1,3 @@
-### Default Locations
-
 By default, DNC data will be stored in the following locations:
 
 |            | Windows                                   | Mac OS                                | Other OSes                        |
