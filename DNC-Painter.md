@@ -11,6 +11,7 @@ The `DncPainterExample` class shows how to set up a simple Glimpse plot with a `
 
 
 The chart can be made less cluttered by disabling some coverages, using the checkboxes in the left panel:
+
 ![](images/DncExplorer2.png)
 
 The color scheme can also be switched to Night Mode:
