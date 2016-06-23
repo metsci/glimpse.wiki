@@ -7,4 +7,10 @@ The `DncPainterExample` class shows how to set up a simple Glimpse plot with a `
 
 
 
-![](images/DncExplorer.png)
+![](images/DncExplorer1.png)
+
+
+![](images/DncExplorer2.png)
+
+
+![](images/DncExplorer3.png)
