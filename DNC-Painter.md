@@ -19,7 +19,7 @@ If you want to override the default locations, the recommended method is to set 
 
 When choosing data locations, be aware that data files can get large -- DNC data, for example, can take up tens of GBs. Also, disk performance can have a noticeable effect on the responsiveness of DNC functionality.
 
-For unusual cases where the DNC data needs to be kept outside the Glimpse data directories, the locations for DNC data can be overridden with the following environment variables:
+For unusual cases where the DNC data needs to be kept separate from the Glimpse data directories, the locations for DNC data can be overridden with the following environment variables:
 
 |            | Environment Variable |
 |------------|----------------------|
