@@ -1,4 +1,4 @@
-Glimpse's DncPainter shows information from Digital Nautical Charts. DNC data for some parts of the world is available for download from the [National Geospatial-Intelligence Agency](http://msi.nga.mil/NGAPortal/DNC.portal). (NOTE: For many parts of the world, only patches are available for download, rather than the full database. For rendering purposes, the full database is required.)
+Glimpse's DncPainter shows information from Digital Nautical Charts. DNC data for some parts of the world is available for download from the [National Geospatial-Intelligence Agency](http://msi.nga.mil/NGAPortal/DNC.portal). See [DNC NGA Data Download](DNC NGA Data Download) for detailed instructions on downloading data. (NOTE: For many parts of the world, only patches are available for download, rather than the full database. For rendering purposes, the full database is required.)
 
 The DNC charts come in a form that isn't well suited to fast rendering. Glimpse addresses this problem in two steps:
 
