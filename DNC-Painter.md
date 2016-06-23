@@ -5,7 +5,7 @@ The DNC charts come in a form that isn't well suited to fast rendering. Glimpse 
 1. Convert from the original VPF format to DNC_FLAT format, which allows fast loading
 2. Project from DNC_FLAT format to DNC_RENDER format, which allows fast rendering
 
-Glimpse write the DNC_FLAT and DNC_RENDER data to disk. The data can be pretty large (tens of GB), so it is worth thinking through where it will get stored, and possibly overriding the default location with environment variables. More info about DNC data dirs is [here](DNC Data Directories), and more info about Glimpse data dirs in general is [here](Data Directories).
+Glimpse write the DNC_FLAT and DNC_RENDER data to disk. The data can be pretty large (tens of GB), so it is worth thinking through where it will get stored, and possibly overriding the default location (e.g. by setting the appropriate environment variables). Details about DNC data dirs are [here](DNC Data Directories), and more info about Glimpse data dirs in general is [here](Data Directories).
 
 Conversion to DNC_RENDER is done on-the-fly while the painter runs, but conversion to DNC_FLAT has to be done up front.
 
