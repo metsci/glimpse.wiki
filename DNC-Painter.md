@@ -14,5 +14,7 @@ The chart can be made less cluttered by disabling some coverages, using the chec
 
 ![](images/DncExplorer2.png)
 
+
 The color scheme can also be switched to Night Mode:
+
 ![](images/DncExplorer3.png)
