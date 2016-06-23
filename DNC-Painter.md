@@ -5,7 +5,9 @@ The `DncPainterExample` class shows how to set up a simple Glimpse plot with a `
 
 ### DncExplorer Example
 
-The DNC module also includes query functionality. The `DncExplorer` example uses DNC queries to highlight chart features inside the axis crosshairs -- enlarging the icon on the chart, and showing feature attributes in the side panel:
+The `DncExplorer` example demonstrates several more advanced DNC features: spatial queries, coverage activation/deactivation, and color theme switching.
+
+`DncExplorer` uses DNC spatial queries to highlight chart features inside the axis crosshairs -- enlarging the icon on the chart, and showing feature attributes in the side panel:
 
 ![](images/DncExplorer1.png)
 
