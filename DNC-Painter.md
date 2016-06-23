@@ -45,7 +45,7 @@ Click the `Convert` button, and wait for conversion to complete:
 
 ### Running DncPainterExample
 
-If you wrote the DNC_FLAT data to the default path, just run `DncPainterExample`:
+If you wrote the DNC_FLAT data to the default location, just run `DncPainterExample`:
 
 ![](images/DncPainterExample.png)
 
