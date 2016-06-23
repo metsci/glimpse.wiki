@@ -8,7 +8,15 @@ Some Glimpse components need a place on disk to store data to be rendered, or to
 "Data" directories contain permanent data, which is hard or impossible to regenerate, and should not be deleted (unless it is no longer needed).
 
 
+### User vs. Shared
+
+"User" directories are generally assumed to be readable and writable by the current user.
+
+"Shared" directories are assumed to be read-only to multiple users.
+
+
 ### Default Locations
+
 Glimpse will use the following directories by default:
 
 |             | Windows                          |
