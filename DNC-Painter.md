@@ -19,11 +19,11 @@ To convert from VPF to DNC_FLAT, run the `Vpf2FlatConverter` tool in the glimpse
 In the `VPF Parent` field, enter the path of the parent directory that contains the DNC database directories:
 
     /home/mike/DNC/
-        dnc01/
-           a0112483/
-           a0112485/
+        DNC01/
+           A0112483/
+           A0112485/
            ...
-        dnc02/
+        DNC02/
         ...
 
 In this case, the parent dir is `/home/mike/DNC`:
