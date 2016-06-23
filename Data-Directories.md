@@ -1,5 +1,13 @@
 Some Glimpse components need a place on disk to store data to be rendered, or to cache temporary data.
 
+
+### Data vs. Cache
+
+"Cache" directories can be freely deleted when not in use by a running program. They will be repopulated the next time the program runs.
+
+"Data" directories contain permanent data, which is hard or impossible to regenerate, and should not be deleted (unless it is no longer needed).
+
+
 ### Default Locations
 Glimpse will use the following directories by default:
 
@@ -21,7 +29,9 @@ Glimpse will use the following directories by default:
 | User data   | `~/.local/share/glimpse` |
 | User cache  | `~/.cache/glimpse`       |
 
+
 ### Overriding with Environment Variables
+
 To use different locations, set the following environment vars:
 
 |             | Environment Variable  |
@@ -32,7 +42,9 @@ To use different locations, set the following environment vars:
 
 When choosing data locations, be aware that data files can get large, depending on what parts of Glimpse you're using (DNC data, for example, can take up tens of GBs). Also, disk performance can have a noticeable effect on the smoothness of some Glimpse functionality.
 
+
 ### Overriding with JVM Properties
+
 To override the locations for a specific run of a program, pass the following JVM props:
 
 |             | JVM Property                    |
