@@ -7,7 +7,7 @@ The DNC charts come in a form that isn't well suited to fast rendering. Glimpse 
 
 Glimpse writes the DNC_FLAT and DNC_RENDER data to disk. The data can be pretty large (tens of GB), so it is worth thinking through where it should be stored, and possibly overriding the default locations (e.g. by setting the appropriate environment variables). Details about DNC data locations are [here](DNC Data Directories), and more info about Glimpse data locations in general is [here](Data Directories).
 
-Conversion to DNC_RENDER is done on-the-fly while the painter runs, but conversion to DNC_FLAT has to be done up front.
+Conversion to DNC_RENDER is done on the fly while the painter runs, but conversion to DNC_FLAT has to be done up front.
 
 
 ### Converting from VPF to DNC_FLAT
